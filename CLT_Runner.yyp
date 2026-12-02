@@ -36,6 +36,9 @@
   },
   "name":"CLT_Runner",
   "resources":[
+    {"id":{"name":"obj_clt","path":"objects/obj_clt/obj_clt.yy",},},
+    {"id":{"name":"obj_comidinha","path":"objects/obj_comidinha/obj_comidinha.yy",},},
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"snd_comidinha","path":"sounds/snd_comidinha/snd_comidinha.yy",},},
     {"id":{"name":"snd_musica_de_fundo","path":"sounds/snd_musica_de_fundo/snd_musica_de_fundo.yy",},},
