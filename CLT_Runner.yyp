@@ -61,6 +61,7 @@
     {"id":{"name":"spr_quadrinho2","path":"sprites/spr_quadrinho2/spr_quadrinho2.yy",},},
     {"id":{"name":"spr_quadrinho3","path":"sprites/spr_quadrinho3/spr_quadrinho3.yy",},},
     {"id":{"name":"spr_quadrinho4","path":"sprites/spr_quadrinho4/spr_quadrinho4.yy",},},
+    {"id":{"name":"spr_zapto","path":"sprites/spr_zapto/spr_zapto.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
