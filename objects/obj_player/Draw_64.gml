@@ -1,0 +1,1 @@
+draw_text(140,5,"Pontos: " + string(global.pontos));

@@ -65,11 +65,11 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"roomId":{"name":"rm_pagina_1","path":"rooms/rm_pagina_1/rm_pagina_1.yy",},},
     {"roomId":{"name":"rm_pagina_2","path":"rooms/rm_pagina_2/rm_pagina_2.yy",},},
     {"roomId":{"name":"rm_pagina_3","path":"rooms/rm_pagina_3/rm_pagina_3.yy",},},
     {"roomId":{"name":"rm_pagina_4","path":"rooms/rm_pagina_4/rm_pagina_4.yy",},},
-    {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
